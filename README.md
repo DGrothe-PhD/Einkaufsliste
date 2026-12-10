@@ -1,6 +1,10 @@
 # Einkaufsliste
 Eine browserfähige Einkaufsliste, minimalistisch angelegt.
 
+## Zielsetzung
+Zielgruppe sind Einkaufsmuffel mit Zeitmangel oder Geh- und Sehbehinderte bzw. Senioren, die lieber keinen Einkaufszettel auf Papier nutzen. 
+Leute, die immer wieder vergessen, etwas mitzubringen, nur weil es weit unten auf dem Einkaufszettel steht, aber gleich hinter dem Eingang liegt…
+
 ## Wie es funktioniert
 * Zweispaltiges Design
   * Links: Häufig gekaufte Produkte mit einstellbaren Mengenangaben
